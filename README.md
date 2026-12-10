@@ -280,10 +280,10 @@ docker compose run --rm simulator --requests 500 --drift
 
 ## Team
 
-Aleksander - Docker connection
-Alessandro - API 
-Justin - Project management
-Eglantine - Dashboard (UI)
-Alek - CI/CD
+Aleksander - Docker connection | 
+Alessandro - API | 
+Justin - Project management + Perfect + Grafana + MLFlow + Prometheus | 
+Eglantine - Dashboard (UI) | 
+Alek - CI/CD |
 Daniel - GitHub setup
 
